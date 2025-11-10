@@ -16,6 +16,13 @@ PRINT_NUM_VIS_TOKENS = False
 SKIP_REPEAT = True
 MODEL_PATH = 'deepseek-ai/DeepSeek-OCR' # change to your model path
 
+# Memory Management Settings (for large PDF processing)
+CHUNK_SIZE = 50  # Number of pages to process per chunk (adjust based on available RAM)
+ENABLE_MEMORY_MONITORING = True  # Enable memory usage logging
+CHECKPOINT_ENABLED = True  # Enable checkpoint system for resumable processing
+CHECKPOINT_DIR = './checkpoints'  # Directory to store checkpoints
+MEMORY_CLEANUP_AGGRESSIVE = True  # Enable aggressive memory cleanup between chunks
+
 # TODO: change INPUT_PATH
 # .pdf: run_dpsk_ocr_pdf.py; 
 # .jpg, .png, .jpeg: run_dpsk_ocr_image.py; 
